@@ -22,6 +22,8 @@ twitch-chat-client
 
 - [ ] 데이터 베이스에 저장하는 기능 추가
 
+---
+
 --- Frontend ---
 
 - GraphQL
