@@ -2,7 +2,7 @@
 https://jinbkim.tistory.com/261.  
 
 ## branch naming convention
-https://codingsight.com/git-branching-naming-convention-best-practices/#:~:text=4.%20Git%20Branch%20with%20Author%20Name
+https://codingsight.com/git-branching-naming-convention-best-practices/#:~:text=4.%20Git%20Branch%20with%20Author%20Name  
 `<author>_<branch_type>_<branch_name>`  
 
 branch types(추가 가능):
