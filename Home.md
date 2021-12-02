@@ -22,6 +22,12 @@ twitch-chat-client
 
 - [ ] 데이터 베이스에 저장하는 기능 추가
 
+- [ ] DevOps 구성
+
+  - [ ] dockerfile, docker-compose.yaml 작성
+
+  - [ ] nestjs + nextjs 환경 구성
+
 ---
 
 --- Frontend ---
