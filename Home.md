@@ -1,1 +1,16 @@
-Welcome to the twitch-chat-analyzer wiki!
+GraphQL
+
+NestJs + NextJs
+
+Bootstrap
+
+eslint
+
+----
+
+Nest Tdd
+
+DB Backup
+
+에러처리 개선
+
