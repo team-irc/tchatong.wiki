@@ -23,21 +23,23 @@ twitch-chat-client
 - [ ] 데이터 베이스에 저장하는 기능 추가
 
 --- Frontend ---
-GraphQL
 
-NestJs + NextJs
+- GraphQL
 
-Bootstrap
+- NestJs + NextJs
 
-eslint
+- Bootstrap
+
+- eslint
 
 --- Backend ---
-Nest GraphQL 적용하기
 
-Nest Tdd 사용하기
+- Nest GraphQL 적용하기
 
-DB Backup 기능 추가하기
+- Nest Tdd 사용하기
 
-에러처리 개선
+- DB Backup 기능 추가하기
+
+- 에러처리 개선
 
 ---- 
