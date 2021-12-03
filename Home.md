@@ -10,7 +10,7 @@ twitch-chat-analyzer
 
 ---
 
-twitch-chat-client
+twitch-chat-crawler
 
 내용: 트위치 채팅통계 수집 프로그램
 
