@@ -18,15 +18,15 @@ twitch-chat-crawler
 
 - [x] 트위치 IRC 클라이언트 프로그램 구현
 
-- [ ] DB 컨테이너 추가
+- [X] DB 컨테이너 추가
 
 - [ ] 데이터 통계내는 기능 추가
 
-- [ ] 데이터 베이스에 저장하는 기능 추가
+- [X] 데이터 베이스에 저장하는 기능 추가
 
 - [ ] DevOps 구성
 
-  - [ ] dockerfile, docker-compose.yaml 작성
+  - [X] dockerfile, docker-compose.yaml 작성
 
   - [ ] nestjs + nextjs 환경 구성
 
