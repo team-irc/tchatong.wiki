@@ -6,4 +6,7 @@
 
 
 ------FRONT--------
-1. npm run build && npm run start
+1. 구글 애널리틱스 설정
+   1-1. _document.js 파일 생성후 복붙
+   1-2. _app.tsx 파일 복붙
+2. npm run build && npm run start
